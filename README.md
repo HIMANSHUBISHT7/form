@@ -6,6 +6,9 @@ Supabase table.
 
 **Tech:** HTML, CSS, JavaScript, Supabase.
 
+> **Submitting does not work at present.** The Supabase project in `supabase.js` is no longer
+> reachable (checked 2026-12-08). To collect responses, point it at your own project.
+
 ## Run
 Open `index.html` through any static web server.
 
